@@ -1,0 +1,143 @@
+
+.contact-page {
+  min-height: 100vh;
+  background: #f7f7ff;
+  color: #29264b;
+  padding-bottom: 60px;
+}
+
+.contact-hero {
+  text-align: center;
+  padding: 65px 20px;
+  background: linear-gradient(120deg, #dedbff, #eeeaff, #dce8ff);
+}
+
+.contact-hero h1 {
+  font-size: 44px;
+  color: #49327d;
+  margin-bottom: 12px;
+}
+
+.contact-hero p {
+  font-size: 18px;
+  color: #555078;
+}
+
+.contact-container {
+  max-width: 1100px;
+  margin: 55px auto;
+  padding: 0 25px;
+  display: grid;
+  grid-template-columns: 1fr 1.3fr;
+  gap: 35px;
+  align-items: start;
+}
+
+.contact-info,
+.contact-form {
+  background: white;
+  padding: 35px;
+  border-radius: 18px;
+  box-shadow: 0 5px 22px rgba(80, 65, 150, 0.10);
+}
+
+.contact-info h2,
+.contact-form h2 {
+  color: #7054d4;
+  font-size: 26px;
+  margin-bottom: 18px;
+}
+
+.contact-info > p {
+  color: #66627c;
+  line-height: 1.7;
+  margin-bottom: 30px;
+}
+
+.contact-detail {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  margin: 25px 0;
+}
+
+.contact-detail span {
+  background: #eeeaff;
+  padding: 14px;
+  border-radius: 12px;
+  font-size: 23px;
+}
+
+.contact-detail h3 {
+  color: #49327d;
+  margin-bottom: 5px;
+  font-size: 17px;
+}
+
+.contact-detail p {
+  color: #66627c;
+  font-size: 14px;
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 17px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 14px 16px;
+  border: 1px solid #dcd8f0;
+  border-radius: 10px;
+  outline: none;
+  font-size: 15px;
+  font-family: inherit;
+  background: #fafaff;
+  color: #29264b;
+  box-sizing: border-box;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  border-color: #7054d4;
+  box-shadow: 0 0 0 3px rgba(112, 84, 212, 0.10);
+}
+
+.contact-form textarea {
+  resize: vertical;
+}
+
+.contact-form button {
+  background: #7054d4;
+  color: white;
+  border: none;
+  padding: 15px;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.contact-form button:hover {
+  background: #49327d;
+  transform: translateY(-2px);
+}
+
+@media (max-width: 768px) {
+  .contact-container {
+    grid-template-columns: 1fr;
+    margin-top: 30px;
+  }
+
+  .contact-hero h1 {
+    font-size: 34px;
+  }
+
+  .contact-info,
+  .contact-form {
+    padding: 25px;
+  }
+}

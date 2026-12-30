@@ -1,0 +1,79 @@
+
+.inquiry-container {
+  max-width: 550px;
+  margin: 40px auto;
+  padding: 30px;
+  background-color: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+}
+
+.inquiry-container h2 {
+  text-align: center;
+  color: #1d3557;
+  margin-bottom: 25px;
+}
+
+.inquiry-container form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.inquiry-container input,
+.inquiry-container select,
+.inquiry-container textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 7px;
+  font-size: 15px;
+  font-family: Arial, sans-serif;
+}
+
+.inquiry-container textarea {
+  min-height: 100px;
+  resize: vertical;
+}
+
+.inquiry-container input:focus,
+.inquiry-container select:focus,
+.inquiry-container textarea:focus {
+  outline: none;
+  border-color: #457b9d;
+}
+
+.inquiry-container button {
+  padding: 13px;
+  background-color: #1d3557;
+  color: white;
+  border: none;
+  border-radius: 7px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.inquiry-container button:hover {
+  background-color: #457b9d;
+}
+
+.error {
+  color: red;
+  font-size: 13px;
+  margin: -8px 0 5px;
+}
+
+.success {
+  color: green;
+  text-align: center;
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+@media (max-width: 600px) {
+  .inquiry-container {
+    margin: 20px 12px;
+    padding: 20px;
+  }
+}

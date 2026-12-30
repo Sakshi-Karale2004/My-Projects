@@ -1,0 +1,375 @@
+
+/* ==============================
+   DAY 29 - TOUR PACKAGES DESIGN
+================================ */
+
+.packages-container {
+  padding: 45px 5%;
+  text-align: center;
+  background: #f3f7fc;
+  min-height: 100vh;
+}
+
+/* Main Heading */
+
+.packages-container h1 {
+  font-size: 34px;
+  color: #17365d;
+  margin-bottom: 12px;
+  font-weight: 700;
+}
+
+.packages-container h1::after {
+  content: "";
+  display: block;
+  width: 75px;
+  height: 4px;
+  background: #f4b942;
+  margin: 12px auto 25px;
+  border-radius: 5px;
+}
+
+/* Filters */
+
+.packages-container .filters {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 35px;
+  flex-wrap: wrap;
+}
+
+.packages-container .filters select {
+  padding: 12px 18px;
+  border: 1px solid #d5dfeb;
+  border-radius: 8px;
+  font-size: 14px;
+  background: white;
+  color: #17365d;
+  cursor: pointer;
+  outline: none;
+  transition: 0.3s;
+}
+
+.packages-container .filters select:focus {
+  border-color: #17365d;
+  box-shadow: 0 0 5px rgba(23, 54, 93, 0.2);
+}
+
+/* Packages Grid */
+
+.packages-container .packages-grid {
+  display: grid;
+  grid-template-columns: repeat(
+    auto-fit,
+    minmax(260px, 1fr)
+  );
+  gap: 28px;
+  align-items: stretch;
+  padding: 10px 0;
+}
+
+/* Package Card */
+
+.packages-container .package-card {
+  position: relative;
+  width: 100%;
+  min-height: 490px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 15px;
+  background: white;
+  border: 1px solid #e3eaf2;
+  border-radius: 14px;
+  overflow: hidden;
+  text-align: left;
+  box-shadow: 0 4px 14px rgba(20, 45, 75, 0.09);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Card Hover */
+
+.packages-container .package-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 25px rgba(20, 45, 75, 0.18);
+}
+
+/* Package Image */
+
+.packages-container .package-card img {
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+  border-radius: 10px;
+  transition: transform 0.4s ease;
+}
+
+.packages-container .package-card:hover img {
+  transform: scale(1.04);
+}
+
+/* Package Name */
+
+.packages-container .package-card h2 {
+  color: #17365d;
+  font-size: 22px;
+  margin: 8px 0;
+  line-height: 1.3;
+}
+
+/* Description */
+
+.packages-container .package-card p {
+  color: #555;
+  font-size: 14px;
+  line-height: 1.6;
+  margin: 3px 0;
+}
+
+/* Destination and Duration */
+
+.packages-container .package-card p strong {
+  color: #17365d;
+}
+
+/* Price */
+
+.packages-container .package-card h3 {
+  background: #fff5dc;
+  color: #17365d;
+  padding: 12px;
+  border-radius: 8px;
+  font-size: 19px;
+  margin: 8px 0;
+}
+
+/* Highlights */
+
+.packages-container .package-card h4 {
+  color: #17365d;
+  font-size: 16px;
+  margin: 5px 0;
+}
+
+.packages-container .package-card ul {
+  padding-left: 22px;
+  margin: 3px 0 12px;
+  color: #555;
+  line-height: 1.8;
+  font-size: 14px;
+}
+
+.packages-container .package-card li::marker {
+  color: #e7a72e;
+}
+
+/* Book Now Button */
+
+.packages-container .package-card .package-btn {
+  margin-top: auto;
+  width: 100%;
+  padding: 13px;
+  border: none;
+  border-radius: 8px;
+  background: #17365d;
+  color: white;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.packages-container .package-card .package-btn:hover {
+  background: #f4b942;
+  color: #17365d;
+  transform: translateY(-2px);
+}
+
+/* Responsive Design */
+
+@media (max-width: 768px) {
+  .packages-container {
+    padding: 30px 18px;
+  }
+
+  .packages-container h1 {
+    font-size: 28px;
+  }
+
+  .packages-container .packages-grid {
+    grid-template-columns: repeat(
+      auto-fit,
+      minmax(230px, 1fr)
+    );
+    gap: 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .packages-container .packages-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .packages-container .package-card {
+    min-height: 450px;
+  }
+}
+
+/* Package Cards - Equal Size Design */
+
+.packages-container {
+  padding: 35px 4%;
+  background: #f4f7fb;
+}
+
+.packages-container .packages-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 22px;
+  align-items: stretch;
+  grid-auto-rows: 480px;
+}
+
+.packages-container .package-card {
+  width: 100%;
+  height: 480px;
+  min-height: 0;
+  max-height: 480px;
+  padding: 12px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  overflow: hidden;
+  border: 1px solid #e1e8f0;
+  border-radius: 12px;
+  background: white;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+  text-align: left;
+  transition: 0.3s ease;
+}
+
+.packages-container .package-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.13);
+}
+
+.packages-container .package-card img {
+  width: 100%;
+  height: 155px;
+  min-height: 155px;
+  flex: 0 0 155px;
+  object-fit: cover;
+  border-radius: 9px;
+}
+
+.packages-container .package-card h2 {
+  font-size: 19px;
+  color: #17365d;
+  margin: 6px 0 2px;
+}
+
+.packages-container .package-card p {
+  font-size: 13px;
+  line-height: 1.4;
+  margin: 3px 0;
+  color: #555;
+}
+
+.packages-container .package-card h3 {
+  font-size: 17px;
+  padding: 9px;
+  margin: 5px 0;
+  background: #fff4d9;
+  color: #17365d;
+  border-radius: 7px;
+}
+
+.packages-container .package-card h4 {
+  font-size: 14px;
+  margin: 5px 0 2px;
+  color: #17365d;
+}
+
+.packages-container .package-card ul {
+  font-size: 13px;
+  line-height: 1.5;
+  padding-left: 20px;
+  margin: 3px 0;
+  overflow: hidden;
+}
+
+.packages-container .package-card .package-btn {
+  width: 100%;
+  margin-top: auto;
+  padding: 11px;
+  background: #17365d;
+  color: white;
+  border: none;
+  border-radius: 7px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.packages-container .package-card .package-btn:hover {
+  background: #eeb83e;
+  color: #17365d;
+}
+
+@media (max-width: 1000px) {
+  .packages-container .packages-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 550px) {
+  .packages-container .packages-grid {
+    grid-template-columns: 1fr;
+    grid-auto-rows: 480px;
+  }
+}
+
+/* Final Package Card Adjustment */
+
+.packages-container .packages-grid {
+  grid-auto-rows: auto;
+  align-items: stretch;
+}
+
+.packages-container .package-card {
+  height: 100%;
+  min-height: 480px;
+  max-height: none;
+  overflow: visible;
+}
+
+.packages-container .package-card ul {
+  overflow: visible;
+  margin-bottom: 12px;
+}
+
+.packages-container .package-card .package-btn {
+  margin-top: auto;
+  flex-shrink: 0;
+}
+
+.packages-back-btn {
+  display: inline-block;
+  padding: 10px 22px;
+  margin-bottom: 18px;
+  background: #1d3557;
+  color: white;
+  border: none;
+  border-radius: 25px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.packages-back-btn:hover {
+  background: #e76f51;
+  transform: translateX(-4px);
+}

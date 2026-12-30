@@ -1,0 +1,149 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f5f9fc;
+}
+
+/* Header */
+
+.header {
+  background-color: #123c69;
+  color: white;
+  padding: 20px 6%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.logo {
+  color: white;
+  font-size: 25px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.navbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 22px;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  font-size: 16px;
+}
+
+.navbar a:hover {
+  color: #ffd166;
+}
+
+/* Home Page */
+
+.hero {
+  min-height: 430px;
+  padding: 100px 20px;
+  text-align: center;
+  color: white;
+  background: linear-gradient(135deg, #123c69, #247ba0);
+}
+
+.hero h1 {
+  font-size: 42px;
+  margin-bottom: 20px;
+}
+
+.hero p {
+  font-size: 18px;
+  line-height: 1.7;
+  max-width: 600px;
+  margin: 0 auto 25px;
+}
+
+.explore-btn {
+  padding: 14px 28px;
+  background-color: #ffd166;
+  color: #123c69;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.explore-btn:hover {
+  background-color: white;
+}
+
+/* Welcome Section */
+
+.welcome {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.welcome h2 {
+  color: #123c69;
+  margin-bottom: 18px;
+  font-size: 28px;
+}
+
+.welcome p {
+  color: #555;
+  line-height: 1.7;
+}
+
+/* Other Pages */
+
+.simple-page {
+  min-height: 400px;
+  padding: 100px 20px;
+  text-align: center;
+  color: #123c69;
+}
+
+/* Footer */
+
+.footer {
+  background-color: #123c69;
+  color: white;
+  text-align: center;
+  padding: 30px 20px;
+}
+
+.footer h3 {
+  margin-bottom: 12px;
+}
+
+.footer p {
+  margin: 10px 0;
+  line-height: 1.6;
+}
+
+/* Responsive Design */
+
+@media (max-width: 768px) {
+  .header {
+    flex-direction: column;
+  }
+
+  .navbar {
+    justify-content: center;
+    gap: 14px;
+  }
+
+  .hero h1 {
+    font-size: 30px;
+  }
+
+  .hero p {
+    font-size: 16px;
+  }
+}
